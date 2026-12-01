@@ -54,6 +54,17 @@
   "HealthAdvisor": {
     "name": "HealthAdvisor",
     "roles1": {
+      "name": "Security & Engineering Lead",
+      "list": {
+        "item1": "Responsible for information security, operational stability and reliability of the platform and infrastructure",
+        "item2": "Establishing and enforcing security policies, secure coding standards, risk assessments and incident response procedures",
+        "item3": "Vulnerability management and coordination of automated security testing and external penetration tests",
+        "item4": "Managing cloud infrastructure, monitoring, alerting, backups and disaster recovery",
+        "item5": "Designing and continuously improving CI/CD pipelines",
+        "item6": "Security review and technical approval of releases, including emergency releases and post-incident reviews"
+      }
+    },
+    "roles2": {
       "name": "Senior Full Stack Developer",
       "list": {
         "item1": "Building and leading a development team in the DACH region to expand an international development team",
