@@ -17,9 +17,9 @@ export const Experience: FC = () => {
     <Stack sx={{ gap: 2, pt: '80px' }}>
       <Typography variant="h5">{t('work.name')}</Typography>
       <HealthAdvisor />
-      <Divider />
-      <Steiner />
       <PageBreak />
+      <Steiner />
+      <Divider />
       <Quatico />
       <Divider />
       <Datage />
