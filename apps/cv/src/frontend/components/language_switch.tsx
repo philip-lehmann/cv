@@ -32,7 +32,6 @@ export const LanguageSwitch: FC = () => {
     >
       <IconButton
         href={{ pathname: '/api/pdf', query: { locale } }}
-        download
         title="download curriculum vitae"
         sx={{ height: '30px', paddingRight: '15px' }}
         component={Link}
