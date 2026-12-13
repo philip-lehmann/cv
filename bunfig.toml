@@ -1,0 +1,3 @@
+[install]
+# Refuse packages published less than 3 days ago (matches renovate minimumReleaseAge).
+minimumReleaseAge = 259200

@@ -70,13 +70,17 @@ export const env = {
   get MINIO_REGION() {
     return fetchEnv('MINIO_REGION');
   },
+  get MINIO_ENDPOINT_OPTIONAL() {
+    return process.env.MINIO_ENDPOINT;
+  },
+  // OpenTelemetry is optional: tracing is only enabled when all three are set.
   get OPEN_TELEMETRY_URL() {
-    return fetchEnv('OPEN_TELEMETRY_URL');
+    return process.env.OPEN_TELEMETRY_URL;
   },
   get OPEN_TELEMETRY_USERNAME() {
-    return fetchEnv('OPEN_TELEMETRY_USERNAME');
+    return process.env.OPEN_TELEMETRY_USERNAME;
   },
   get OPEN_TELEMETRY_PASSWORD() {
-    return fetchEnv('OPEN_TELEMETRY_PASSWORD');
+    return process.env.OPEN_TELEMETRY_PASSWORD;
   },
 };

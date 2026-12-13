@@ -7,3 +7,8 @@ node_modules
 
 out
 videos
+dist
+.nx
+*.mp4
+*.m4v
+*.webm
