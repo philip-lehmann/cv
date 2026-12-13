@@ -10,7 +10,7 @@ import { getMessages } from '../messages';
 import { createEmotionCache } from '../shared/createEmotionCache';
 import type { AppData, Messages } from '../shared/types';
 import { createFaroTempKey } from './faro';
-import { assetBuilds, assetPath } from './routes/static';
+import { assets } from './routes/static';
 
 export const ServerLayout = (
   Component: ElementType,
@@ -79,9 +79,9 @@ export const serveApp = async (
     const emotionChunks = extractCriticalToChunks(fullHtml);
     const emotionCss = constructStyleTagsFromChunks(emotionChunks);
 
-    const entryPoint = assetBuilds.filter((build) => build.kind === 'entry-point');
-    const entryPointHtml = entryPoint
-      .map((build) => `<script src="/static${assetPath(build)}" type="module" defer></script>`)
+    const entryPointHtml = assets
+      .filter((asset) => asset.kind === 'entry-point')
+      .map((asset) => `<script src="/static${asset.urlPath}" type="module" defer></script>`)
       .join('');
 
     return new Response(fullHtml.replace('</head>', `${emotionCss}${entryPointHtml}</head>`), {

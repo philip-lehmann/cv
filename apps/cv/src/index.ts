@@ -6,31 +6,40 @@ import { getOpenTelemetry } from './server/getOpenTelemetry';
 import { apiRoute } from './server/routes/api';
 import { pageRoute } from './server/routes/page';
 import { staticRoute } from './server/routes/static';
+import { buildSecurityHeaders } from './server/securityHeaders';
 
 const requestTimings = new WeakMap<Request, number>();
+const securityHeaders = buildSecurityHeaders();
+
+const publicErrorMessage = (status: number) => {
+  if (status === 404) return 'Not Found';
+  if (status < 500) return 'Bad Request';
+  return 'Internal Server Error';
+};
 
 new Elysia()
   .use(getOpenTelemetry())
-  .onRequest(({ request }) => {
+  .onRequest(({ request, set }) => {
     requestTimings.set(request, Date.now());
+    Object.assign(set.headers, securityHeaders);
   })
   .onError(({ error, request, set }) => {
     const url = new URL(request.url);
 
-    if (typeof (error as { status?: unknown }).status === 'number') {
-      set.status = (error as { status: number }).status;
-    } else {
-      set.status = 500;
-    }
+    const status =
+      typeof (error as { status?: unknown }).status === 'number' ? (error as { status: number }).status : 500;
+    set.status = status;
 
     logError('http_error', {
       type: 'http',
       method: request.method,
       path: url.pathname,
-      search: url.search,
-      status: set.status,
+      status,
       error,
     });
+
+    // Never echo internal error messages back to the client.
+    return publicErrorMessage(status);
   })
   .onAfterHandle(({ set, request, status }) => {
     const start = requestTimings.get(request);
@@ -40,7 +49,6 @@ new Elysia()
       type: 'http',
       method: request.method,
       path: url.pathname,
-      search: url.search,
       status: set.status ?? status,
       duration_ms: durationMs,
     });

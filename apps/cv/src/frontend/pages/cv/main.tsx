@@ -1,5 +1,6 @@
 /// <reference lib="dom" />
 
+import { initGoogleAnalytics } from '@cv/components/head/google_analytics';
 import type { Messages } from '@cv/components/intl';
 import { RouteProvider } from '@cv/components/route';
 import { FaroErrorBoundary, getWebInstrumentations, initializeFaro } from '@grafana/faro-react';
@@ -10,6 +11,8 @@ import Page from './page';
 
 const cache = createEmotionCache();
 const appData = JSON.parse(document.body.dataset.appdata || '{}') as AppData & { messages: Messages };
+
+initGoogleAnalytics(appData.googleAnalyticsKey);
 
 const faro =
   appData.faroUrl && appData.faroApiKey
