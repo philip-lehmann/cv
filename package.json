@@ -24,8 +24,8 @@
     "@mui/icons-material": "9.6.0",
     "@mui/material": "9.6.0",
     "@opentelemetry/api": "1.10.0",
-    "@opentelemetry/exporter-trace-otlp-grpc": "0.302.0",
-    "@opentelemetry/exporter-trace-otlp-http": "0.302.0",
+    "@opentelemetry/exporter-trace-otlp-grpc": "0.303.0",
+    "@opentelemetry/exporter-trace-otlp-http": "0.303.0",
     "@opentelemetry/sdk-trace-node": "2.12.0",
     "date-fns": "4.4.0",
     "elysia": "1.4.32",
@@ -50,8 +50,8 @@
     "nx": "24.1.1"
   },
   "overrides": {
-    "@opentelemetry/sdk-node": "0.302.0",
-    "@opentelemetry/instrumentation": "0.302.0",
+    "@opentelemetry/sdk-node": "0.303.0",
+    "@opentelemetry/instrumentation": "0.303.0",
     "minimatch": "11.0.13"
   }
 }
