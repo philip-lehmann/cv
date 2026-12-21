@@ -12,7 +12,7 @@
         "@emotion/react": "11.14.0",
         "@emotion/server": "11.11.0",
         "@emotion/styled": "11.14.1",
-        "@grafana/faro-react": "2.16.1",
+        "@grafana/faro-react": "2.18.0",
         "@mui/icons-material": "9.6.0",
         "@mui/material": "9.6.0",
         "@opentelemetry/api": "1.10.0",
@@ -313,13 +313,13 @@
 
     "@emotion/weak-memoize": ["@emotion/weak-memoize@0.4.0", "", {}, "sha512-snKqtPW01tN0ui7yu9rGv69aJXr/a/Ywvl11sUjNtEcRc+ng/mQriFL0wLXMef74iHa/EkftbDzU9F8iFbH+zg=="],
 
-    "@grafana/faro-core": ["@grafana/faro-core@2.16.1", "", { "dependencies": { "@opentelemetry/api": "^1.9.0", "@opentelemetry/otlp-transformer": "^0.223.0" } }, "sha512-Zrgm7vIcV7D2Uz/O1kLtgN6yk3LwjxTG803QO2LIJLF4wqG2bhNkPIhEsoFTjeVBGW4tIfzzqcO+Ogi4AGtTtg=="],
+    "@grafana/faro-core": ["@grafana/faro-core@2.18.0", "", { "dependencies": { "@opentelemetry/api": "^1.9.0", "@opentelemetry/otlp-transformer": "^0.223.0" } }, "sha512-SKoAS+CknZ7fdRLjtG+VMoa9IBZt0cLKNgwvaoIZGoRhCfnmgD4GoQWY0miAmz4GmFUoqOEXL6q8ozA24axuuw=="],
 
-    "@grafana/faro-react": ["@grafana/faro-react@2.16.1", "", { "dependencies": { "@grafana/faro-web-sdk": "^2.16.1", "@grafana/faro-web-tracing": "^2.16.1", "hoist-non-react-statics": "^3.3.2" }, "peerDependencies": { "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0", "react-dom": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0", "react-router": "^7.12.0 || ^8.0.0", "react-router-dom": "^4.0.0 || ^5.0.0 || ^6.0.0 || ^7.0.0" }, "optionalPeers": ["react-dom", "react-router", "react-router-dom"] }, "sha512-wNiXfmeHOKL0b4jWqIHZPrBn3f70TOo7vX0HHtqF0GHBYad4JaL8r8mJuqtB+jadSA0zjI2l6Iqm0wa/JK4BGA=="],
+    "@grafana/faro-react": ["@grafana/faro-react@2.18.0", "", { "dependencies": { "@grafana/faro-web-sdk": "^2.18.0", "@grafana/faro-web-tracing": "^2.18.0", "hoist-non-react-statics": "^3.3.2" }, "peerDependencies": { "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0", "react-dom": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0", "react-router": "^7.12.0 || ^8.0.0", "react-router-dom": "^4.0.0 || ^5.0.0 || ^6.0.0 || ^7.0.0" }, "optionalPeers": ["react-dom", "react-router", "react-router-dom"] }, "sha512-FcNAnoI4mQNU/9+hk5Vbrhl5ufQQ3gW4OpOZ/6lqdpNCPNW6+szI1r6fYXoYCyYWKrTA7o1oNpeJBlyWnGn8/w=="],
 
-    "@grafana/faro-web-sdk": ["@grafana/faro-web-sdk@2.16.1", "", { "dependencies": { "@grafana/faro-core": "^2.16.1", "ua-parser-js": "1.0.42", "web-vitals": "^6.0.0" } }, "sha512-uRTWA16u2eQ/suNVe00jfEA8oZyX/ABb9EAzmpmrq8mSfd5Alik8cxn1rSIed3Au2In/yn4O3l0ONdK70NueKA=="],
+    "@grafana/faro-web-sdk": ["@grafana/faro-web-sdk@2.18.0", "", { "dependencies": { "@grafana/faro-core": "^2.18.0", "ua-parser-js": "1.0.42", "web-vitals": "^6.0.0" } }, "sha512-2quGlviGiq+rdzjqQpkNpVDV0YGj+ghXyNUPfkOHRQri6CAGIhPs/KAVrK1XFuEH9dddze0IDGQOpqtm7JVaEA=="],
 
-    "@grafana/faro-web-tracing": ["@grafana/faro-web-tracing@2.16.1", "", { "dependencies": { "@grafana/faro-web-sdk": "^2.16.1", "@opentelemetry/api": "^1.9.0", "@opentelemetry/core": "^2.0.0", "@opentelemetry/exporter-trace-otlp-http": "^0.223.0", "@opentelemetry/instrumentation": "^0.223.0", "@opentelemetry/instrumentation-fetch": "^0.223.0", "@opentelemetry/instrumentation-xml-http-request": "^0.223.0", "@opentelemetry/otlp-transformer": "^0.223.0", "@opentelemetry/resources": "^2.0.0", "@opentelemetry/sdk-trace-web": "^2.0.0", "@opentelemetry/semantic-conventions": "^1.32.0" } }, "sha512-IBAuuxE9N3GA9gyha4026xNIQVokN01T0zY0nH1bCXsKDbi2f20LhbzFxOReL6dNjH6pH2KccR0W8kkAwq6p9Q=="],
+    "@grafana/faro-web-tracing": ["@grafana/faro-web-tracing@2.18.0", "", { "dependencies": { "@grafana/faro-core": "^2.18.0", "@grafana/faro-web-sdk": "^2.18.0", "@opentelemetry/api": "^1.9.0", "@opentelemetry/core": "^2.0.0", "@opentelemetry/exporter-trace-otlp-http": "^0.223.0", "@opentelemetry/instrumentation": "^0.223.0", "@opentelemetry/instrumentation-fetch": "^0.223.0", "@opentelemetry/instrumentation-xml-http-request": "^0.223.0", "@opentelemetry/otlp-transformer": "^0.223.0", "@opentelemetry/resources": "^2.0.0", "@opentelemetry/sdk-trace-web": "^2.0.0", "@opentelemetry/semantic-conventions": "^1.32.0" } }, "sha512-axtFVeGtiDVD2GScVu3zxh/DcUEgdY6R/QRmtauIzhz9bxd7Fqzs+V3t/SzbUfBFSiuJ7Q/VJVuCdKqiwQvx9w=="],
 
     "@grpc/grpc-js": ["@grpc/grpc-js@1.14.7", "", { "dependencies": { "@grpc/proto-loader": "^0.8.0", "@js-sdsl/ordered-map": "^4.4.2" } }, "sha512-W4W/fcBMGRVtG6dW2c7cw2mnpS3hvbBd+oQXjh2iYFTZDk1JJmcNqkM5KSaPubQpamlUUurrlb7G1s9NJeERmQ=="],
 
