@@ -1,5 +1,5 @@
 # Build stage: compile the browser bundle once, at image build time.
-FROM oven/bun:1.4.5 AS builder
+FROM oven/bun:1.5.0 AS builder
 WORKDIR /app
 
 ENV NODE_ENV=production
@@ -12,7 +12,7 @@ COPY apps/cv/src ./apps/cv/src
 RUN bun apps/cv/src/scripts/build-assets.ts
 
 # Production stage
-FROM oven/bun:1.4.5 AS runner
+FROM oven/bun:1.5.0 AS runner
 WORKDIR /app
 
 ENV NODE_ENV=production
