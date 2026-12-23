@@ -30,7 +30,7 @@
         "@biomejs/biome": "2.6.11",
         "@nx/devkit": "24.1.1",
         "@nx/js": "^24.0.0",
-        "@riwi/biomejs": "0.1.1",
+        "@riwi/biomejs": "0.1.2",
         "@riwi/bun": "0.1.1",
         "@riwi/docker": "0.1.1",
         "@riwi/nx": "0.1.1",
@@ -475,7 +475,7 @@
 
     "@protobufjs/utf8": ["@protobufjs/utf8@1.1.2", "", {}, "sha512-b1UQwcEZ4yCnMCD8DAL1VlbvBJE9/IX4FTIp7BG1xYpf29SLazLSrqUkj4w7Y5y7cCVP6E5tcqqcI0xemPkHug=="],
 
-    "@riwi/biomejs": ["@riwi/biomejs@0.1.1", "", { "peerDependencies": { "@biomejs/biome": ">= 2.4.0" } }, "sha512-aK6HLxiVmKPDHezIcSvJggk49HC5mhNTajBnxF69ErE9pnepep5RaCzU/J84hGITGrmuMz2WiGz2nkMXR5pyoA=="],
+    "@riwi/biomejs": ["@riwi/biomejs@0.1.2", "", { "peerDependencies": { "@biomejs/biome": ">= 2.4.0" } }, "sha512-WdQclxiJaSn161H+BVsysE9pLBG0yZZiSjkJRGVskPjHx5PMtF3XK4qrmGQrtZvVgV6yc4HSnTg80DLO+IaSbQ=="],
 
     "@riwi/bun": ["@riwi/bun@0.1.1", "", {}, "sha512-iMt9a951NngdC1fqgKfB/x8RciZXa70JWSqr2Yd1nJwWMlFXldNpxraUmD550gYDy/mzWxMjBp8MkW5toc4iiA=="],
 
