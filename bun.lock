@@ -34,7 +34,7 @@
         "@riwi/bun": "0.1.2",
         "@riwi/docker": "0.1.2",
         "@riwi/nx": "0.1.2",
-        "@riwi/tsc": "0.1.1",
+        "@riwi/tsc": "0.1.2",
         "@types/bun": "1.5.0",
         "@types/react": "19.3.4",
         "@types/react-dom": "19.3.0",
@@ -483,7 +483,7 @@
 
     "@riwi/nx": ["@riwi/nx@0.1.2", "", {}, "sha512-zgCdemzhRRHuFcjzZmK7Np7Nsbo3XWYnDlalVTBBCI7XRmRKoIykZh7vZy8DmmHwnPqnXgaz3KVhXbn3LxXHCA=="],
 
-    "@riwi/tsc": ["@riwi/tsc@0.1.1", "", {}, "sha512-vvSJFiH1u6d5Fj5w1sEHYykER6CJo8PY+4GgbjNMoHwzhf53H+t/Dr19jDIOWkq8QLXnSl3HoXfFvlpWOmTabQ=="],
+    "@riwi/tsc": ["@riwi/tsc@0.1.2", "", {}, "sha512-JWyIIY6gjA+4wm9zRFMXGKti612RXL/lvy43ucKFZ4V9GP69KHCyTxSKiBBtkIEaxC0r/pWNKFAuRPVbmOU/XA=="],
 
     "@sinclair/typebox": ["@sinclair/typebox@0.34.52", "", {}, "sha512-XiMQh7qqVlxZzcVD+kkGMNGMzcTrDMLWI7S4x7z1MkCkbDPrekpZXEUK0eZqZFMuHQg2a2DZOcDIh9o5v3Gonw=="],
 
