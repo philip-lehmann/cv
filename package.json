@@ -39,7 +39,7 @@
     "@nx/devkit": "24.1.1",
     "@nx/js": "^24.0.0",
     "@riwi/biomejs": "0.1.2",
-    "@riwi/bun": "0.1.1",
+    "@riwi/bun": "0.1.2",
     "@riwi/docker": "0.1.2",
     "@riwi/nx": "0.1.2",
     "@riwi/tsc": "0.1.1",
