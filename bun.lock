@@ -32,7 +32,7 @@
         "@nx/js": "^24.0.0",
         "@riwi/biomejs": "0.1.2",
         "@riwi/bun": "0.1.1",
-        "@riwi/docker": "0.1.1",
+        "@riwi/docker": "0.1.2",
         "@riwi/nx": "0.1.1",
         "@riwi/tsc": "0.1.1",
         "@types/bun": "1.5.0",
@@ -479,7 +479,7 @@
 
     "@riwi/bun": ["@riwi/bun@0.1.1", "", {}, "sha512-iMt9a951NngdC1fqgKfB/x8RciZXa70JWSqr2Yd1nJwWMlFXldNpxraUmD550gYDy/mzWxMjBp8MkW5toc4iiA=="],
 
-    "@riwi/docker": ["@riwi/docker@0.1.1", "", {}, "sha512-5vc0NR6e1nTHxRDjJH+2T8UTUoSQCq4VgfIbNDGohLUkhI8y86x3BAvpnv6AJs2rGopLIXUerpLu7dd+YCQ/aA=="],
+    "@riwi/docker": ["@riwi/docker@0.1.2", "", {}, "sha512-Q0QQX9m2PxHAmXf+vufkAdxNPqa/JXm42WWs0DjcGmeXUMgaF2r2fV+xNOFcp0lr5jutuZ1tR64cLIvxNFyfwg=="],
 
     "@riwi/nx": ["@riwi/nx@0.1.1", "", {}, "sha512-32Ma/NCLe5++0FWLXlyXmPbbqkB8sNCoWIw1RNPAC21AGiKcaXXNzU3LDFFwzzLf4VAXXU3ABsMLl22diXbslA=="],
 
