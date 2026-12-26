@@ -36,7 +36,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.11",
-    "@nx/devkit": "24.1.1",
+    "@nx/devkit": "24.2.1",
     "@nx/js": "^24.0.0",
     "@riwi/biomejs": "0.1.2",
     "@riwi/bun": "0.1.2",
@@ -47,7 +47,7 @@
     "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "@typescript/native-preview": "7.0.0-dev.20260707.2",
-    "nx": "24.1.1"
+    "nx": "24.2.1"
   },
   "overrides": {
     "@opentelemetry/sdk-node": "0.303.0",
